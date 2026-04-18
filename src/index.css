@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Courier New", Courier, monospace;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+
+  --color-bg: #050505;
+  --color-panel: #111111;
+  --color-accent-cyan: #00f2ff;
+  --color-accent-pink: #ff007f;
+  --color-accent-lime: #39ff14;
+  --color-text-main: #e0e0e0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    background-image: linear-gradient(rgba(0, 242, 255, 0.03) 1px, transparent 1px), 
+                      linear-gradient(90deg, rgba(0, 242, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
